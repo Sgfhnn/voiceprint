@@ -2,6 +2,7 @@
   "name": "voiceprint",
   "version": "0.1.0",
   "private": true,
+  "description": "Multi-client social media caption generator",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
